@@ -1,5 +1,5 @@
 const BASE_URL = (
-  import.meta.env.VITE_API_BASE_URL || 'http://187.53.128.37:8000/api'
+  import.meta.env.VITE_API_BASE_URL || 'http://187.53.128.37/api'
 ).replace(/\/+$/, '');
 
 const TOKEN_KEY = 'tag_admin_token';
